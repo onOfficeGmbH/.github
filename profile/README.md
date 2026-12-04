@@ -15,4 +15,4 @@ Join around 370 colleagues at one of the leading software providers for the real
 
 - [Official website](https://en.onoffice.com/)
 - [API Documentation](https://apidoc.onoffice.de/)
-- [Tech-Blog](https://tech-blog.onoffice.de/)
+- [Tech-Blog](https://onoffice.com/blog/tech-topics/)
