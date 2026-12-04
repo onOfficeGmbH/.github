@@ -1,4 +1,4 @@
-## We are onOffice
+## onOffice – always on your side
 
 ![onOffice - develop together, work flexibly, automate routine tasks](https://raw.githubusercontent.com/onOfficeGmbH/.github/main/profile/onOffice-banner.png)
 
