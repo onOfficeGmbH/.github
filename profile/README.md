@@ -1,6 +1,6 @@
 ## onOffice – always on your side
 
-![onOffice - develop together, work flexibly, automate routine tasks](https://raw.githubusercontent.com/onOfficeGmbH/.github/main/profile/onOffice-banner.png)
+![onOffice - develop together, work flexibly, automate routine tasks](https://raw.githubusercontent.com/onOfficeGmbH/.github/main/profile/Github-Banner-1200x400px-1.jpg)
 
 We build CRM software, websites, mobile apps, and cloud infrastructure for the European real estate industry.
 Join around 370 colleagues at one of the leading software providers for the real estate industry. Take ownership, collaborate with great people, and bring your ideas to life.
