@@ -2,7 +2,9 @@
 
 ![onOffice - develop together, work flexibly, automate routine tasks](https://raw.githubusercontent.com/onOfficeGmbH/.github/main/profile/onOffice-banner.png)
 
-We create software and websites for real estate agents. Our CRM software is specifically developed for the management of real estate properties and leads. We've been around since 2001 and cloud-based from the start.
+We build CRM software, websites, mobile apps, and cloud infrastructure for the European real estate industry.
+Join around 370 colleagues at one of the leading software providers for the real estate industry. Take ownership, collaborate with great people, and bring your ideas to life.
+
 
 ### Open source projects
 
